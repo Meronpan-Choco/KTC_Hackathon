@@ -24,3 +24,6 @@ dist-ssr/
 *.out
 backend/bin/
 backend/tmp/
+
+# secrets
+secrets/*
